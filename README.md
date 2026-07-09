@@ -2,6 +2,8 @@
 
 This project demonstrates a simple decision tree classification workflow using the Pima Indians Diabetes Dataset.
 
+<img width="2000" height="1000" alt="diabetes" src="https://github.com/user-attachments/assets/b49fd69f-a1c8-44ca-9eab-a5f86a95e6a6" />
+
 ## Project Overview
 
 The notebook trains a Decision Tree Classifier to predict whether a patient is likely to have diabetes based on medical measurements such as:
